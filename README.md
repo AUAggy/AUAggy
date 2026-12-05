@@ -16,6 +16,7 @@ I write the technical guides I wish existed. Security hardening for people who m
 - **Shield Advanced costs $3,000 a month, plus data transfer fees.** Shield Standard is automatic and free, and it is what most accounts actually have. [Shield](https://aggyswebservices.com/category/security-identity-compliance/aws-shield/).
 - **SSH traffic recorded today can be decrypted later.** Harvest now, decrypt later, taught with one worked example and a checklist for your own systems. [HarvestAttack](https://harvestattack.com).
 - **Catching a fallacy does not win the argument, and "the AI said so" is an appeal to authority.** A bad argument fails to support a conclusion; it does not disprove it. A model's answer is testimony, not a test. [SpotTheFallacy](https://github.com/AUAggy/SpotTheFallacy).
+- **The cheapest way to ship a second game was to keep it out of the app.** Math Champs is one 37 KB file: no install, no build step, no server, nothing running that can fail, and it plays the moment it opens, wifi or not. [Play](https://aidentrivia.fun/math/).
 
 <details>
 <summary>More things I wish somebody had told me</summary>
@@ -40,6 +41,7 @@ I write the technical guides I wish existed. Security hardening for people who m
 | [supportbot-langchain-demo](https://github.com/AUAggy/supportbot-langchain-demo) | Local RAG agent demo: LangGraph, LangChain tools, FAISS, Streamlit UI. Inspectable tool-calling agents, no OpenAI or Anthropic keys. | - |
 | [Ashworth Station](https://github.com/AUAggy/ashworth-station) | A zombie survival FPS in one HTML file. | [Play](https://auaggy.github.io/ashworth-station/) |
 | [Elapsed](https://github.com/AUAggy/elapsed) | A dot-matrix clock for the week, month, and year. | [Site](https://auaggy.github.io/elapsed/) |
+| [AidenTrivia](https://aidentrivia.fun) | Two offline-first browser games for kids: 500 trivia questions across ten categories, plus a five-level mental maths game. | [Play](https://aidentrivia.fun) |
 
 ## How I work
 
