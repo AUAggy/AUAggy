@@ -15,12 +15,14 @@ I write the technical guides I wish existed. Security hardening for people who m
 - **S3 has been strongly consistent since December 2020.** Any guide still telling you to design around eventual consistency is describing a service that no longer exists. [S3](https://aggyswebservices.com/category/storage/amazon-s3/).
 - **Shield Advanced costs $3,000 a month, plus data transfer fees.** Shield Standard is automatic and free, and it is what most accounts actually have. [Shield](https://aggyswebservices.com/category/security-identity-compliance/aws-shield/).
 - **SSH traffic recorded today can be decrypted later.** Harvest now, decrypt later, taught with one worked example and a checklist for your own systems. [HarvestAttack](https://harvestattack.com).
+- **CloudHSM generates keys `never-extractable` by default, so most signing keys cannot be imported into KMS at all.** Run `key list --verbose` before planning anything. A key that cannot leave means a cutover to a new KMS key and a verifier switch, not a copy. [CloudHSM to KMS](https://gist.github.com/AUAggy/5d0c548bd917be84a3ae8710e0455f89).
 - **Catching a fallacy does not win the argument, and "the AI said so" is an appeal to authority.** A bad argument fails to support a conclusion; it does not disprove it. A model's answer is testimony, not a test. [SpotTheFallacy](https://github.com/AUAggy/SpotTheFallacy).
 - **The cheapest way to ship a second game was to keep it out of the app.** Math Champs is one 37 KB file: no install, no build step, no server, nothing running that can fail, and it plays the moment it opens, wifi or not. [Play](https://aidentrivia.fun/math/).
 
 <details>
 <summary>More things I wish somebody had told me</summary>
 
+- **`key list` returns ten keys by default.** On a busy cluster, the keys you never see are the ones you never audit. Pass `--max-items`, or loop on the returned `next_token`. [CloudHSM to KMS](https://gist.github.com/AUAggy/5d0c548bd917be84a3ae8710e0455f89).
 - **Banned-word lists do not fix AI prose.** "Robust estimator" and "critical section" are terms of art. The slop is padded lead-ins, repeated claims, and canned phrasing. [deslop](https://github.com/AUAggy/deslop).
 - **A 3D browser FPS needs no build step, no server, and no telemetry.** One HTML file. Agents wrote the code; I set the constraints and judged what shipped. [Ashworth Station](https://github.com/AUAggy/ashworth-station).
 - **The Wednesday row is not about Wednesday.** It is how far through the week you are, and the week starts Monday, so Wednesday lunchtime reads 50%. [Elapsed](https://github.com/AUAggy/elapsed), a clock for where you are in time, not what time it is.
